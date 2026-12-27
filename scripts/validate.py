@@ -15,7 +15,7 @@ Checks (each can be skipped with --skip <name>):
              base 'en' has a real common name, unless listed in
              data/validation/shadow_allowlist.json. This is the class of bug
              that hid bat common names behind their Latin names.
-  casing     In lowercase-convention locales (fi, sv, no) species common names
+  casing     In lowercase-convention locales (fi, sv, no, pl) species common names
              start with a lowercase letter, except what keeps_capital allows:
              a Latin name in the key's genus, a synonym sharing the key's
              epithet, and separate-word genitive proper nouns (e.g. "Stellers
@@ -83,7 +83,7 @@ ZWNJ = "\u200c"
 # against the national authorities (Kotus/Luomus, Spakradet/Artdatabanken,
 # Artsdatabanken/NNKF) and cross-checked with iNaturalist and eBird. da and is
 # use Title Case by convention and are intentionally excluded.
-LOWERCASE_LOCALES = ("fi", "sv", "no")
+LOWERCASE_LOCALES = ("fi", "sv", "no", "pl")
 
 # English sound-event labels whose keys are binomial-shaped and would otherwise
 # pollute the genus set (e.g. "Human vocal", "Power tools"). These are not
