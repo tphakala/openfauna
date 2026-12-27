@@ -65,7 +65,7 @@ const (
 var requiredColumns = []string{"scientific_name", "common_name", "taxon_group", "record_type", "inat_id", "wikidata_qid"}
 
 // lowercaseLocales use a lowercase initial for species names.
-var lowercaseLocales = map[string]bool{"fi": true, "sv": true, "no": true}
+var lowercaseLocales = map[string]bool{"fi": true, "sv": true, "no": true, "pl": true}
 
 type stringList []string
 
